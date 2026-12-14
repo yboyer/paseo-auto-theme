@@ -25,7 +25,7 @@
   "devDependencies": {
     "@getpaseo/plugin": "0.20.3",
     "@tsconfig/node26": "26.0.2",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@types/react": "19.3.3",
     "@yboyer/config": "2.4.2",
     "react": "19.3.1",
